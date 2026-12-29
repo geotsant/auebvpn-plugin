@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "bagobago.aueb-vpn",
+  "name": "AUEB VPN",
+  "version": "1.0.0",
+  "author": "bagobago",
+  "description": "Toggle the AUEB OpenVPN3 connection from the bar.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "AUEB VPN",
+    "description": "One-click toggle for the AUEB OpenVPN3 connection",
+    "category": "Network",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
